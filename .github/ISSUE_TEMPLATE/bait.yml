@@ -1,0 +1,20 @@
+name: Drop a bait
+description: Ask Herry a data question. He answers with a small analysis.
+title: "Bait: "
+labels: ["bait"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your data question
+      description: What would you like to know? Start the title with "Bait:" and put the question here.
+      placeholder: Which country moved the most?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context (optional)
+      description: Anything that helps, such as a dataset, a link or why you are curious.
+    validations:
+      required: false
