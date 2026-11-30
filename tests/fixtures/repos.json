@@ -127,6 +127,50 @@
                   }
                 ]
               }
+            },
+            {
+              "name": "private-notes",
+              "isPrivate": true,
+              "isFork": false,
+              "stargazerCount": 0,
+              "languages": {
+                "edges": [
+                  {
+                    "size": 1000,
+                    "node": {
+                      "name": "Go"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "name": "herryvo06.github.io",
+              "isPrivate": false,
+              "isFork": false,
+              "stargazerCount": 1,
+              "languages": {
+                "edges": [
+                  {
+                    "size": 70000,
+                    "node": {
+                      "name": "TypeScript"
+                    }
+                  },
+                  {
+                    "size": 9000,
+                    "node": {
+                      "name": "CSS"
+                    }
+                  },
+                  {
+                    "size": 1500,
+                    "node": {
+                      "name": "HTML"
+                    }
+                  }
+                ]
+              }
             }
           ]
         }

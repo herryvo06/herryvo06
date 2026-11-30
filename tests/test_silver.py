@@ -23,11 +23,12 @@ def test_contributions_deduped_and_in_range(cfg):
 
 def test_private_repo_names_never_in_silver(cfg):
     con = build_silver(cfg)
-    assert con.execute("SELECT count(*) FROM repos WHERE is_private").fetchone()[0] == 1
-    assert con.execute("SELECT name FROM repos WHERE is_private").fetchone()[0] is None
+    assert con.execute("SELECT count(*) FROM repos WHERE is_private").fetchone()[0] == 2
+    assert con.execute("SELECT count(name) FROM repos WHERE is_private").fetchone()[0] == 0
+    assert con.execute("SELECT count(*) FROM repos").fetchone()[0] == 6   # duplicate public repo deduped
     for t in TABLES:
         blob = duckdb.sql(f"SELECT * FROM '{cfg.silver_dir}/{t}.parquet'").fetchall()
-        assert "secret-project" not in str(blob)
+        assert "secret-project" not in str(blob) and "private-notes" not in str(blob)
 
 
 def test_forks_and_private_excluded_from_languages(cfg):
