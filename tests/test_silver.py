@@ -51,3 +51,10 @@ def test_totals(cfg):
     con = build_silver(cfg)
     assert con.execute("SELECT commits, pull_requests, issues, repos_contributed_to "
                        "FROM contribution_totals").fetchone() == (38, 4, 3, 5)
+
+
+def test_empty_tackle_box_builds(cfg):
+    # The real Tackle Box starts empty: read_json_auto cannot infer labels from [].
+    (cfg.bronze_today / "issues_bait.json").write_text('{"fetchedAt": "2026-11-29T06:00:00Z", "source": "rest", "response": []}')
+    con = build_silver(cfg)
+    assert con.execute("SELECT count(*) FROM bait_issues").fetchone()[0] == 0

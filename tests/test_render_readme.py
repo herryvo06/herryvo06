@@ -14,3 +14,5 @@ def test_readme_uses_gold_numbers_and_canonical_links(cfg):
     assert "mailto:syquocuyvo@gmail.com" in text
     assert "secret-project" not in text
     assert "{{" not in text
+    assert "Stars earned" not in text                     # the portfolio never shows stars
+    assert "https://herryvo06.github.io" in text
