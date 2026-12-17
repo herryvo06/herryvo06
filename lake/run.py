@@ -1,4 +1,4 @@
-"""Orchestrate bronze -> silver -> gold -> README.
+"""Orchestrate bronze -> silver -> gold -> year card + README.
 
     python -m lake.run                       # real run (needs GITHUB_TOKEN)
     python -m lake.run --root /tmp/x --skip-fetch --today 2026-11-29   # offline dry run
@@ -13,6 +13,7 @@ from pathlib import Path
 from lake.bronze import fetch_bronze, prune_bronze
 from lake.config import BRONZE_KEEP_DAYS, Config, get_token
 from lake.gold import build_gold, write_gold
+from lake.render_card import render_card
 from lake.render_readme import render_readme
 from lake.silver import build_silver
 
@@ -44,6 +45,7 @@ def main(argv: list[str] | None = None) -> int:
     print(f"silver: wrote {cfg.silver_dir}")
     gold = build_gold(con, cfg)
     print(f"gold:   wrote {write_gold(gold, cfg)}")
+    print(f"card:   wrote {render_card(gold, cfg)}")
     print(f"readme: wrote {render_readme(gold, cfg)}")
     removed = prune_bronze(cfg, BRONZE_KEEP_DAYS)
     print(f"bronze: pruned {len(removed)} old folder(s)")
