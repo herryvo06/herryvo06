@@ -1,6 +1,6 @@
 # The Insight Lake pipeline
 
-A small medallion pipeline. It turns Herry Vo's GitHub data into `gold/github.json` for [the website](https://herryvo06.github.io) and renders this profile's `README.md` from the same Gold data, so GitHub and the website always show the same numbers.
+A small medallion pipeline. It turns Herry Vo's GitHub data into `gold/github.json` and renders this profile's `README.md` from it. The [portfolio](https://herryvo06.github.io) no longer reads Gold: its activity section calls the public GitHub API live.
 
 ```
 GitHub GraphQL API ──▶ BRONZE  bronze/<date>/contributions.json, repos.json, issues_bait.json
