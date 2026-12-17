@@ -14,6 +14,14 @@ _RAW = {
     "raw_repos": "repos.json",
     "raw_issues": "issues_bait.json",
 }
+# Explicit types where inference fails: an empty Tackle Box ([]) gives labels no list type.
+_COLUMNS = {
+    "raw_issues": (
+        "{'fetchedAt': 'VARCHAR', 'source': 'VARCHAR', 'response': "
+        "'STRUCT(number BIGINT, title VARCHAR, state VARCHAR, labels STRUCT(name VARCHAR)[], "
+        "html_url VARCHAR, closed_at VARCHAR, pull_request JSON)[]'}"
+    ),
+}
 _SQL = [
     "silver_contributions_daily.sql",
     "silver_contribution_totals.sql",
@@ -33,9 +41,9 @@ def build_silver(cfg: Config, bronze_dir: Path | None = None) -> duckdb.DuckDBPy
     con = duckdb.connect(":memory:")
     con.execute("SET TimeZone='UTC'")
     for view, filename in _RAW.items():
-        con.execute(
-            f"CREATE TEMP VIEW {view} AS SELECT * FROM read_json_auto({_quote(bronze_dir / filename)})"
-        )
+        src = _quote(bronze_dir / filename)
+        reader = f"read_json({src}, columns={_COLUMNS[view]})" if view in _COLUMNS else f"read_json_auto({src})"
+        con.execute(f"CREATE TEMP VIEW {view} AS SELECT * FROM {reader}")
     params = {"start": cfg.start.isoformat(), "today": cfg.today.isoformat()}
     for name in _SQL:
         sql = (cfg.sql_dir / name).read_text()
