@@ -1,0 +1,178 @@
+{
+  "fetchedAt": "2026-12-17T00:57:26Z",
+  "source": "github-graphql",
+  "response": {
+    "data": {
+      "user": {
+        "repositories": {
+          "nodes": [
+            {
+              "name": "ai201-project1-unofficial-guide-starter-v2026",
+              "isPrivate": false,
+              "isFork": true,
+              "stargazerCount": 0,
+              "languages": {
+                "edges": [
+                  {
+                    "size": 84223,
+                    "node": {
+                      "name": "Python"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "name": "ai201-project2-fitfindr-starter-v2026",
+              "isPrivate": false,
+              "isFork": true,
+              "stargazerCount": 0,
+              "languages": {
+                "edges": [
+                  {
+                    "size": 91297,
+                    "node": {
+                      "name": "Python"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "name": "ai201-project3-takemeter-starter-v2026",
+              "isPrivate": false,
+              "isFork": true,
+              "stargazerCount": 0,
+              "languages": {
+                "edges": [
+                  {
+                    "size": 34135,
+                    "node": {
+                      "name": "Python"
+                    }
+                  },
+                  {
+                    "size": 36621,
+                    "node": {
+                      "name": "Jupyter Notebook"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Southeast-Asia-Financial-Flows-Analytics",
+              "isPrivate": false,
+              "isFork": false,
+              "stargazerCount": 0,
+              "languages": {
+                "edges": [
+                  {
+                    "size": 1009820,
+                    "node": {
+                      "name": "Jupyter Notebook"
+                    }
+                  },
+                  {
+                    "size": 14051,
+                    "node": {
+                      "name": "Python"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "name": "ai201-project4-provenance-guard-starter-v2026",
+              "isPrivate": false,
+              "isFork": true,
+              "stargazerCount": 0,
+              "languages": {
+                "edges": [
+                  {
+                    "size": 97587,
+                    "node": {
+                      "name": "Python"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Leetcode---my-solutions",
+              "isPrivate": false,
+              "isFork": false,
+              "stargazerCount": 0,
+              "languages": {
+                "edges": [
+                  {
+                    "size": 10666,
+                    "node": {
+                      "name": "Python"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "name": "herryvo06.github.io",
+              "isPrivate": false,
+              "isFork": false,
+              "stargazerCount": 0,
+              "languages": {
+                "edges": [
+                  {
+                    "size": 3192,
+                    "node": {
+                      "name": "HTML"
+                    }
+                  },
+                  {
+                    "size": 2806,
+                    "node": {
+                      "name": "JavaScript"
+                    }
+                  },
+                  {
+                    "size": 282151,
+                    "node": {
+                      "name": "TypeScript"
+                    }
+                  },
+                  {
+                    "size": 5046,
+                    "node": {
+                      "name": "CSS"
+                    }
+                  },
+                  {
+                    "size": 1515,
+                    "node": {
+                      "name": "Python"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "name": "herryvo06",
+              "isPrivate": false,
+              "isFork": false,
+              "stargazerCount": 0,
+              "languages": {
+                "edges": [
+                  {
+                    "size": 27281,
+                    "node": {
+                      "name": "Python"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}
