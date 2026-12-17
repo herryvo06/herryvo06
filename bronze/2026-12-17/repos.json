@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T01:07:28Z",
+  "fetchedAt": "2026-12-17T12:12:47Z",
   "source": "github-graphql",
   "response": {
     "data": {
@@ -122,33 +122,9 @@
               "languages": {
                 "edges": [
                   {
-                    "size": 3192,
+                    "size": 189514,
                     "node": {
                       "name": "HTML"
-                    }
-                  },
-                  {
-                    "size": 2806,
-                    "node": {
-                      "name": "JavaScript"
-                    }
-                  },
-                  {
-                    "size": 282151,
-                    "node": {
-                      "name": "TypeScript"
-                    }
-                  },
-                  {
-                    "size": 5046,
-                    "node": {
-                      "name": "CSS"
-                    }
-                  },
-                  {
-                    "size": 1515,
-                    "node": {
-                      "name": "Python"
                     }
                   }
                 ]
@@ -162,12 +138,21 @@
               "languages": {
                 "edges": [
                   {
-                    "size": 27281,
+                    "size": 36726,
                     "node": {
                       "name": "Python"
                     }
                   }
                 ]
+              }
+            },
+            {
+              "name": "resume",
+              "isPrivate": false,
+              "isFork": false,
+              "stargazerCount": 0,
+              "languages": {
+                "edges": []
               }
             }
           ]
