@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T11:51:25Z",
+  "generatedAt": "2026-12-19T11:20:25Z",
   "range": {
     "from": "2026-01-01",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
   },
   "calendar": [
     {
@@ -1413,6 +1413,10 @@
     {
       "date": "2026-12-18",
       "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "count": 0
     }
   ],
   "totals": {
@@ -1425,9 +1429,9 @@
   },
   "streaks": {
     "current": {
-      "days": 3,
-      "start": "2026-12-15",
-      "end": "2026-12-17"
+      "days": 0,
+      "start": null,
+      "end": null
     },
     "longest": {
       "days": 14,
@@ -1437,7 +1441,7 @@
   },
   "activeDays": {
     "active": 40,
-    "total": 352
+    "total": 353
   },
   "weekday": [
     41,
