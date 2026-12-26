@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T12:54:50Z",
+  "generatedAt": "2026-12-26T12:14:36Z",
   "range": {
     "from": "2026-01-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
   },
   "calendar": [
     {
@@ -1441,6 +1441,10 @@
     {
       "date": "2026-12-25",
       "count": 0
+    },
+    {
+      "date": "2026-12-26",
+      "count": 0
     }
   ],
   "totals": {
@@ -1465,7 +1469,7 @@
   },
   "activeDays": {
     "active": 43,
-    "total": 359
+    "total": 360
   },
   "weekday": [
     50,
